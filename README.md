@@ -2,7 +2,11 @@
 
 A complete colour picker for React Native drawn with Skia: a hue ring around a saturation and value square (or a bar layout), an alpha slider on a checkerboard, a hex field, swatches, and an eyedropper that samples any image with a magnifying loupe. Drags run on the UI thread with Reanimated and Gesture Handler. Every piece is exported on its own.
 
-https://github.com/user-attachments/assets/REPLACE-WITH-UPLOADED-DEMO
+
+
+https://github.com/user-attachments/assets/33061798-bc12-425c-9ae5-7cd970298c0e
+
+
 
 _Demo recorded on the iOS Simulator from the example app: [docs/demo.mp4](docs/demo.mp4)._
 
