@@ -1,6 +1,6 @@
 {
   "name": "@asaddevworld/skia-color-picker",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Color picker for React Native drawn with Skia: hue wheel, saturation and value area, alpha slider, hex input, swatches, and image eyedropper",
   "main": "./lib/module/index.js",
   "types": "./lib/typescript/src/index.d.ts",

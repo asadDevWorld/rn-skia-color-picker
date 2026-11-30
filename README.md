@@ -6,11 +6,11 @@ A complete colour picker for React Native drawn with Skia: a hue ring around a s
 
 
 
-https://github.com/user-attachments/assets/33061798-bc12-425c-9ae5-7cd970298c0e
+<a href="https://github.com/asadDevWorld/rn-skia-color-picker/blob/main/docs/demo.mp4"><img src="https://raw.githubusercontent.com/asadDevWorld/rn-skia-color-picker/main/docs/demo.gif" width="300" alt="rn-skia-color-picker demo" /></a>
 
 
 
-_Demo recorded on the iOS Simulator from the example app: [docs/demo.mp4](docs/demo.mp4)._
+_Demo recorded on the iOS Simulator from the example app, shown at 2x speed. Full video: [docs/demo.mp4](docs/demo.mp4)._
 
 ## Install
 
