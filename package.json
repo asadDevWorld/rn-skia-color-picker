@@ -1,5 +1,5 @@
 {
-  "name": "rn-skia-color-picker",
+  "name": "@asaddevworld/skia-color-picker",
   "version": "0.1.0",
   "description": "Color picker for React Native drawn with Skia: hue wheel, saturation and value area, alpha slider, hex input, swatches, and image eyedropper",
   "main": "./lib/module/index.js",
@@ -63,7 +63,8 @@
   },
   "homepage": "https://github.com/asadDevWorld/rn-skia-color-picker#readme",
   "publishConfig": {
-    "registry": "https://registry.npmjs.org/"
+    "registry": "https://registry.npmjs.org/",
+    "access": "public"
   },
   "devDependencies": {
     "@eslint/compat": "^2.1.1",
