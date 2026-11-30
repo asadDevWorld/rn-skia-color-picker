@@ -12,7 +12,7 @@ import {
   Eyedropper,
   hexToRgba,
   type PickerLayout,
-} from 'rn-skia-color-picker';
+} from '@asaddevworld/skia-color-picker';
 
 const colors = {
   bg: '#0F1115',
