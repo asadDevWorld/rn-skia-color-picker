@@ -13,13 +13,13 @@ _Demo recorded on the iOS Simulator from the example app: [docs/demo.mp4](docs/d
 ## Install
 
 ```bash
-npm install rn-skia-color-picker @shopify/react-native-skia react-native-reanimated react-native-worklets react-native-gesture-handler
+npm install @asaddevworld/skia-color-picker @shopify/react-native-skia react-native-reanimated react-native-worklets react-native-gesture-handler
 ```
 
 With Expo:
 
 ```bash
-npx expo install rn-skia-color-picker @shopify/react-native-skia react-native-reanimated react-native-worklets react-native-gesture-handler
+npx expo install @asaddevworld/skia-color-picker @shopify/react-native-skia react-native-reanimated react-native-worklets react-native-gesture-handler
 ```
 
 Requires React Native 0.76 or newer, Skia 2, Reanimated 4, and Gesture Handler 3, with `GestureHandlerRootView` at the root.
@@ -27,7 +27,7 @@ Requires React Native 0.76 or newer, Skia 2, Reanimated 4, and Gesture Handler 3
 ## Usage
 
 ```tsx
-import { ColorPicker } from 'rn-skia-color-picker';
+import { ColorPicker } from '@asaddevworld/skia-color-picker';
 
 <ColorPicker
   value={hex}
@@ -39,7 +39,7 @@ import { ColorPicker } from 'rn-skia-color-picker';
 Sample a colour from an image:
 
 ```tsx
-import { Eyedropper } from 'rn-skia-color-picker';
+import { Eyedropper } from '@asaddevworld/skia-color-picker';
 
 <Eyedropper image={skImage} width={320} onPick={setHex} />
 ```
@@ -47,7 +47,7 @@ import { Eyedropper } from 'rn-skia-color-picker';
 Build your own layout from the pieces:
 
 ```tsx
-import { useColorState, HueWheel, SaturationValueArea, ChannelSlider } from 'rn-skia-color-picker';
+import { useColorState, HueWheel, SaturationValueArea, ChannelSlider } from '@asaddevworld/skia-color-picker';
 ```
 
 ## API
