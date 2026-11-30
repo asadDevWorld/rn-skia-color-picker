@@ -1,5 +1,7 @@
 # rn-skia-color-picker
 
+[![npm](https://img.shields.io/npm/v/@asaddevworld/skia-color-picker)](https://www.npmjs.com/package/@asaddevworld/skia-color-picker)
+
 A complete colour picker for React Native drawn with Skia: a hue ring around a saturation and value square (or a bar layout), an alpha slider on a checkerboard, a hex field, swatches, and an eyedropper that samples any image with a magnifying loupe. Drags run on the UI thread with Reanimated and Gesture Handler. Every piece is exported on its own.
 
 
